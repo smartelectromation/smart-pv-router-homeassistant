@@ -13,8 +13,10 @@ pour le tableau de bord Énergie, modes des Sorties 1 et 2, Boost, et une carte 
 
 **Le routeur est ouvert** : en Modulation manuelle, c'est Home Assistant qui fixe la puissance de
 chaque sortie. Vous pouvez donc **écrire les automatisations que vous voulez** (prix spot, heures
-creuses, batterie, prévisions...). Un exemple est fourni pour démarrer :
-[Piloter le routeur par une automatisation](#piloter-le-routeur-par-une-automatisation).
+creuses, batterie, prévisions...).
+
+> **[Piloter le routeur par une automatisation](#piloter-le-routeur-par-une-automatisation)** : un
+> exemple est fourni pour démarrer.
 
 Comme elle passe par HTTP, le routeur garde sa liaison MQTT avec le serveur Smart Electromation : le
 tableau de bord en ligne (Grafana) et le suivi par smartelectromation.com restent disponibles.
@@ -93,10 +95,10 @@ l'écran demandent un firmware qui annonce la version de son API (clé `API` de 
 horaires, le délestage, le Seuil Auto, la Cible Modulation et la relance réseau Sortie 2 demandent
 `API` 2 ou plus. Sans sonde, la température du chauffe-eau est « inconnue ».
 
-**Batterie.** Si le routeur lit une batterie externe, l'intégration affiche sa puissance (positive en
-charge, négative en décharge), son niveau de charge et son état de connexion, et la consommation de
-la maison en tient compte. Quand la batterie ne répond plus au routeur, sa puissance et son niveau
-sont « inconnus ».
+**Smart PV-Router Hybride.** L'intégration prend en charge le Smart PV-Router Hybride : la batterie
+lue par le routeur apparaît avec sa puissance (positive en charge, négative en décharge), son niveau
+de charge et son état de connexion, et la consommation de la maison en tient compte. Quand la
+batterie ne répond plus au routeur, sa puissance et son niveau sont « inconnus ».
 
 Les réglages sont dans la fiche de l'appareil, carte **Configuration** : bouton **Réglages** de la page
 Smart PV-Router (administrateurs), ou Paramètres > Appareils et services > Smart PV-Router.
@@ -217,9 +219,10 @@ It reads the router on your local network, with no cloud and no MQTT broker: mea
 energy for the Energy dashboard, Output 1 and Output 2 modes, Boost, and an animated house card.
 
 **The router is open**: in Manual dimmer mode, Home Assistant sets the power of each output. You can
-therefore **write any automation you want** (spot price, off-peak hours, battery, forecasts...). An
-example is supplied to get started:
-[Control the router from an automation](#control-the-router-from-an-automation).
+therefore **write any automation you want** (spot price, off-peak hours, battery, forecasts...).
+
+> **[Control the router from an automation](#control-the-router-from-an-automation)**: an example
+> is supplied to get started.
 
 Because it uses HTTP, the router keeps its MQTT link to the Smart Electromation server: the online
 dashboard (Grafana) and the follow-up by smartelectromation.com remain available.
@@ -297,10 +300,10 @@ display need a firmware that reports its API version (`API` key in `/getjson`); 
 shedding, auto threshold, dimmer target and Output 2 night heating need `API` 2 or later. Without a
 probe, the water heater temperature is "unknown".
 
-**Battery.** If the router reads an external battery, the integration shows its power (positive when
-charging, negative when discharging), its state of charge and its connection state, and the house
-consumption takes it into account. When the battery no longer answers the router, its power and
-level are "unknown".
+**Smart PV-Router Hybrid.** The integration supports the Smart PV-Router Hybrid: the battery read by
+the router shows with its power (positive when charging, negative when discharging), its state of
+charge and its connection state, and the house consumption takes it into account. When the battery
+no longer answers the router, its power and level are "unknown".
 
 Settings are on the device page, **Configuration** card: **Settings** button on the Smart PV-Router
 page (administrators), or Settings > Devices & services > Smart PV-Router.
