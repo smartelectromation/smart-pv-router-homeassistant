@@ -255,5 +255,5 @@ Exemple : le chauffe-eau d'abord, puis la piscine sur la Sortie 2 quand l'eau es
 
 ---
 
-Smart PV-Router by Smart Electromation Technology · [smartelectromation.com](https://smartelectromation.com)
+Smart PV-Router by Smart Electromation Technology · [www.smartelectromation.com](https://smartelectromation.com/)
 · Home Assistant est une marque de son propriétaire.

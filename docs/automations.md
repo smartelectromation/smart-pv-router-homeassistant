@@ -249,5 +249,5 @@ Example: the water heater first, then the pool on Output 2 once the water is hot
 
 ---
 
-Smart PV-Router by Smart Electromation Technology · [smartelectromation.com](https://smartelectromation.com)
+Smart PV-Router by Smart Electromation Technology · [www.smartelectromation.com](https://smartelectromation.com/en/)
 · Home Assistant is a trademark of its owner.

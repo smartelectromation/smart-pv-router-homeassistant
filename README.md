@@ -5,8 +5,13 @@
 ## Français
 
 Intégration Home Assistant du **Smart PV-Router by Smart Electromation Technology**, routeur solaire conçu et
-fabriqué en France par Smart Electromation Technology. Site officiel :
-[smartelectromation.com](https://smartelectromation.com).
+fabriqué en France par Smart Electromation Technology.
+
+**Site officiel : [www.smartelectromation.com](https://smartelectromation.com/)**
+
+[Produits](https://smartelectromation.com/produits/) · [Smart PV-Router Hybride](https://smartelectromation.com/smart-pv-router-hybride/) ·
+[Routeur triphasé](https://smartelectromation.com/routeur-solaire-triphase/) · [Simulateur d'économies](https://smartelectromation.com/simulateur-deconomies/) ·
+[Contact](https://smartelectromation.com/contact/)
 
 Elle lit le routeur sur le réseau local, sans cloud et sans broker MQTT : mesures, énergies du jour
 pour le tableau de bord Énergie, modes des Sorties 1 et 2, Boost, et une carte animée de la maison.
@@ -95,10 +100,11 @@ l'écran demandent un firmware qui annonce la version de son API (clé `API` de 
 horaires, le délestage, le Seuil Auto, la Cible Modulation et la relance réseau Sortie 2 demandent
 `API` 2 ou plus. Sans sonde, la température du chauffe-eau est « inconnue ».
 
-**Smart PV-Router Hybride.** L'intégration prend en charge le Smart PV-Router Hybride : la batterie
-lue par le routeur apparaît avec sa puissance (positive en charge, négative en décharge), son niveau
-de charge et son état de connexion, et la consommation de la maison en tient compte. Quand la
-batterie ne répond plus au routeur, sa puissance et son niveau sont « inconnus ».
+**Smart PV-Router Hybride.** L'intégration prend en charge le [Smart PV-Router
+Hybride](https://smartelectromation.com/smart-pv-router-hybride/) : la batterie lue par le routeur
+apparaît avec sa puissance (positive en charge, négative en décharge), son niveau de charge et son
+état de connexion, et la consommation de la maison en tient compte. Quand la batterie ne répond plus
+au routeur, sa puissance et son niveau sont « inconnus ».
 
 Les réglages sont dans la fiche de l'appareil, carte **Configuration** : bouton **Réglages** de la page
 Smart PV-Router (administrateurs), ou Paramètres > Appareils et services > Smart PV-Router.
@@ -209,11 +215,17 @@ Signaler un problème : [tickets du dépôt](https://github.com/smartelectromati
 en joignant les diagnostics de l'intégration (Paramètres > Appareils et services > Smart PV-Router >
 ⋮ > Télécharger les diagnostics).
 
+Une question sur le routeur lui-même : [page Contact du site](https://smartelectromation.com/contact/).
+
 ## English
 
 Home Assistant integration for the **Smart PV-Router by Smart Electromation Technology**, a solar router designed
-and made in France by Smart Electromation Technology. Official website:
-[smartelectromation.com](https://smartelectromation.com).
+and made in France by Smart Electromation Technology.
+
+**Official website: [www.smartelectromation.com](https://smartelectromation.com/en/)**
+
+[Products](https://smartelectromation.com/en/products/) · [Smart PV-Router Hybrid](https://smartelectromation.com/en/smart-pv-router-hybrid/) ·
+[Three-phase router](https://smartelectromation.com/en/three-phase-solar-diverter/) · [Contact](https://smartelectromation.com/en/contact-us/)
 
 It reads the router on your local network, with no cloud and no MQTT broker: measurements, daily
 energy for the Energy dashboard, Output 1 and Output 2 modes, Boost, and an animated house card.
@@ -300,10 +312,11 @@ display need a firmware that reports its API version (`API` key in `/getjson`); 
 shedding, auto threshold, dimmer target and Output 2 night heating need `API` 2 or later. Without a
 probe, the water heater temperature is "unknown".
 
-**Smart PV-Router Hybrid.** The integration supports the Smart PV-Router Hybrid: the battery read by
-the router shows with its power (positive when charging, negative when discharging), its state of
-charge and its connection state, and the house consumption takes it into account. When the battery
-no longer answers the router, its power and level are "unknown".
+**Smart PV-Router Hybrid.** The integration supports the [Smart PV-Router
+Hybrid](https://smartelectromation.com/en/smart-pv-router-hybrid/): the battery read by the router
+shows with its power (positive when charging, negative when discharging), its state of charge and
+its connection state, and the house consumption takes it into account. When the battery no longer
+answers the router, its power and level are "unknown".
 
 Settings are on the device page, **Configuration** card: **Settings** button on the Smart PV-Router
 page (administrators), or Settings > Devices & services > Smart PV-Router.
@@ -411,9 +424,11 @@ Report a problem: [repository issues](https://github.com/smartelectromation/smar
 with the integration diagnostics attached (Settings > Devices & services > Smart PV-Router > ⋮ >
 Download diagnostics).
 
+A question about the router itself: [Contact page of the website](https://smartelectromation.com/en/contact-us/).
+
 ---
 
-© 2026 Smart Electromation Technology.
+© 2026 Smart Electromation Technology · [www.smartelectromation.com](https://smartelectromation.com/)
 
 **Code** : licence [MIT](LICENSE). **Photos et captures de la carte, logo, icône et marques** « Smart PV-Router »
 et « Smart Electromation Technology » : © Smart Electromation Technology, tous droits réservés, hors
