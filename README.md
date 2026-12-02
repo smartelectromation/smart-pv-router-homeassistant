@@ -197,9 +197,8 @@ réseau et la baisse quand la maison soutire.
   une seconde fois avec l'intégration. Les deux fonctionnent ensemble, mais n'utilisez qu'une seule des
   deux sources dans le tableau de bord Énergie.
 - **Version MQTT** : cette intégration lit le routeur en HTTP. Pour passer par un broker MQTT, il existe
-  [PvRouter NRI](https://github.com/nri04/ha-pvrouter-nri), développée indépendamment et non éditée par
-  Smart Electromation Technology. Installées ensemble, les deux intégrations font apparaître le routeur
-  deux fois.
+  [PvRouter NRI](https://github.com/nri04/ha-pvrouter-nri), développée indépendamment. Installées
+  ensemble, les deux intégrations font apparaître le routeur deux fois.
 - **Modulation manuelle** : le réglage n'agit qu'en mode Modulation manuelle. Avec un firmware plus ancien,
   qui ne renvoie pas cette valeur, Home Assistant affiche la dernière valeur envoyée.
 - **Redémarrage** : il remet à zéro une partie des compteurs du jour.
@@ -407,8 +406,8 @@ when the house imports.
   second time with the integration. Both work together, but use only one of the two sources in the
   Energy dashboard.
 - **MQTT version**: this integration reads the router over HTTP. To go through an MQTT broker, there is
-  [PvRouter NRI](https://github.com/nri04/ha-pvrouter-nri), developed independently and not published by
-  Smart Electromation Technology. If both integrations are installed, the router shows up twice.
+  [PvRouter NRI](https://github.com/nri04/ha-pvrouter-nri), developed independently. If both
+  integrations are installed, the router shows up twice.
 - **Manual dimmer**: only acts in Manual dimmer mode. With an older firmware, which does not report
   this value, Home Assistant shows the last value sent.
 - **Restart**: it resets part of the daily counters.
