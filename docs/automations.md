@@ -212,9 +212,10 @@ actions:
 
 ### 6.4 Battery first
 
-If the router reads your battery ("Battery level" entity) or another integration tracks it, give the
-surplus to the water heater only once it is almost full. The simplest way: start from example 6.1
-(*Take control*) and add a condition:
+If the router reads your battery ([Smart PV-Router
+Hybrid](https://smartelectromation.com/en/smart-pv-router-hybrid/), "Battery level" entity) or
+another integration tracks it, give the surplus to the water heater only once it is almost full. The
+simplest way: start from example 6.1 (*Take control*) and add a condition:
 
 ```yaml
 conditions:

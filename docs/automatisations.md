@@ -218,9 +218,11 @@ actions:
 
 ### 6.4 La batterie d'abord
 
-Si le routeur lit votre batterie (entité « Niveau de la batterie ») ou si une autre intégration la
-suit, ne donnez le surplus au chauffe-eau qu'une fois qu'elle est presque pleine. Le plus simple :
-partir de l'exemple 6.1 (*Prendre le contrôle*) et ajouter une condition :
+Si le routeur lit votre batterie ([Smart PV-Router
+Hybride](https://smartelectromation.com/smart-pv-router-hybride/), entité « Niveau de la batterie »)
+ou si une autre intégration la suit, ne donnez le surplus au chauffe-eau qu'une fois qu'elle est
+presque pleine. Le plus simple : partir de l'exemple 6.1 (*Prendre le contrôle*) et ajouter une
+condition :
 
 ```yaml
 conditions:
